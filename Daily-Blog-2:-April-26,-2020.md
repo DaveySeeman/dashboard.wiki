@@ -10,4 +10,4 @@ I retrieved the data from the Johns Hopkins dialy reports of covid-19. I then wr
 
 2. Modify convert.py - 25 minutes
 
-I modified convert.py to contain the proper element numbers in my templist. I also changed the line fi=open("03-22-2019),"r") to fi = open("04-21-2020.csv","r") so that the new data file is opened instead of the old one.
+I modified convert.py to contain the proper element numbers in my templist. I also changed the line fi=open("03-22-2019),"r") to fi = open("04-21-2020.csv","r") so that the new data file is opened instead of the old one. I then ran the new convert.py in my covid-19 file's terminal. The terminate wrote out 233 markers into the leaf.txt file, which I copy-pasted into my index.html.
