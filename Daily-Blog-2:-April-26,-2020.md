@@ -17,3 +17,5 @@ I modified convert.py to contain the proper element numbers in my templist. I al
 ![](https://github.com/DaveySeeman/dashboard/blob/master/DailyBlog2%231.png)
 
 **After Work Period**
+
+![](https://github.com/DaveySeeman/dashboard/blob/master/DailyBlog2%232.png)
