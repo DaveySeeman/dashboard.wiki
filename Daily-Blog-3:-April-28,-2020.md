@@ -19,3 +19,7 @@ I spent 20 minutes creating the external CSS page nearing the end of the work pe
 * Step 1. Create a new file called dash.css and insert it into my "Covid-19" folder on the computer.
 * Step 2. Using basic CSS attributes such and background-colour, start to style homepage. Make background colour aqua (light blue) and make h1 text red (using the colour attribute).
 * Upload newly created stylesheet into Github repo.
+
+
+# Site After Work Period:
+![](https://github.com/DaveySeeman/dashboard/blob/master/DailyBlog3.png)
