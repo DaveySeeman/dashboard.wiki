@@ -10,7 +10,7 @@ Exactly how I did this is shown in the image below:
 
 I also named my repo during the process of creating it. I named it "dashboard".
 
-**2. Added the example index.html code into the repo. **
+2. Added the example index.html code into the repo.
 
 **Use of Time and Resources:** I spent 10 minutes doing this. The two resources I used were the IDE brackets and the website github.com. The index.html file started on the IDE brackets. I uploaded this code file created on brackets onto Github.
 
