@@ -26,7 +26,7 @@ Task 2: Animated Nav Bar - 30 minutes
 }
 
 * Step 4. Add "is-active" to one of the <a> hrefs in HTML, depending on the page the user is on. This can be done like so:
- <!–– <a href="index.html" class="nav-item is-active" active-color="orange">Home</a> ––>
+ <!–– <a href="#" class="nav-item is-active" active-color="orange">Home</a> ––>
 (I had to comment out the code above because Github would put the actual link instead of the code in my wiki when I did not.)
 * Step 5. Using javascript, make the CSS page indicator float into its position when a new page is selected. This can be done with the following code: 
 
