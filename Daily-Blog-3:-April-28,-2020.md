@@ -1,4 +1,5 @@
-**Summary:**This was a 2 hour long work period I spend making some significant advancements on my dashboard. I created a feature that allows users to switch what data shows up on the map, whether it be confirmed cases, recovered cases, or deaths. I also set up an external CSS page so that all three of my pages will eventually look similar. My external CSS stylesheet will set the same page styling for all three pages so that my site looks uniform. For example, all my pages will have the same background colour. Right now, I am planning on using a light blue colour scheme, however, this might be changed in the future.
+**Summary:** 
+This was a 2 hour long work period I spend making some significant advancements on my dashboard. I created a feature that allows users to switch what data shows up on the map, whether it be confirmed cases, recovered cases, or deaths. I also set up an external CSS page so that all three of my pages will eventually look similar. My external CSS stylesheet will set the same page styling for all three pages so that my site looks uniform. For example, all my pages will have the same background colour. Right now, I am planning on using a light blue colour scheme, however, this might be changed in the future.
 
 **Use of Time and Resources**
 
