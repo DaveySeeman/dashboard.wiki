@@ -1,3 +1,4 @@
+**Summary:**
 During this work period at home I changed the data from the example data, taken on March 22, 2020 to more recent data taken on April 21, 2020. This process required me to use data wrangling. 
 
 **Use of Time and Resources** This was a 45 minute work period. For the first 30 minutes of the work period, I followed the steps on Mr. Hoel's "Milestone #1" video to replace the data and modify convert.py (the steps to do this are explained in the tasks section below). After these 30 minutes I had a problem, my map was not showing up, and my console signified that there was a syntax error in my index.html. For the final 15 minutes I used error checking to figure out that the problem was that I was using the wrong element numbers in my templist.
