@@ -26,24 +26,24 @@ Task 2: Animated Nav Bar - 30 minutes
 `}`
 
 * Step 4. Add "is-active" to one of the <a> hrefs in HTML, depending on the page the user is on. This can be done like so:
- `<!–– <a href="#" class="nav-item is-active" active-color="orange">Home</a> ––>`
+ ` <a href="#" class="nav-item is-active" active-color="orange">Home</a>`
 * Step 5. Using javascript, make the CSS page indicator float into its position when a new page is selected. This can be done with the following code:
 
-`const indicator = document.querySelector('.nav-indicator');`
+`const indicator = document.querySelector('.nav-indicator');`        
 `const items = document.querySelectorAll('.nav-item');`
 
 `function handleIndicator(el) {`
     `items.forEach(item => {`
         `item.classList.remove('is-active');`
         `item.removeAttribute('style');`
-  `});`
+  `});`              
     `indicator.style.width = ${el.offsetWidth}px;`
     `indicator.style.left = ${el.offsetLeft}px;`
     `indicator.style.backgroundColor = el.getAttribute('active-color');`
 
     `el.classList.add('is-active');`
     `el.style.color = el.getAttribute('active-color');`
-`}`
+`}`       
 `items.forEach((item, index) => {`
     `item.addEventListener('click', (e) => { handleIndicator(e.target)});`
     `item.classList.contains('is-active') && handleIndicator(item);`
