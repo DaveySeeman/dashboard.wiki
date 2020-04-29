@@ -16,7 +16,7 @@ Task 1: Two New Pages - 10 minutes
 
 Task 2: Animated Nav Bar - 30 minutes
 
-* Step 1. Code a basic nav bar with three buttons labeled "Home", "About", and,"Visuals". Each button takes the user to the page that matches the button's label when clicked. This can be achieved using the ,<a> tag. Put this nav bar on all three pages.
+* Step 1. Code a basic nav bar with three buttons labeled "Home", "About", and,"Visuals". Each button takes the user to the page that matches the button's label when clicked. This can be achieved using the ,`<a>` tag. Put this nav bar on all three pages.
 * Step 2. Code some CSS into the nav bar. Use the box-shadow property to add a shadow to the nav bar. Use border-radius to make the nav bar rounded on its edges. Position the nav bar to fit well on your page.
 * Step 3. Code some sort of indicator to identify which page the user is on using CSS. I decided that this indicator would be a rounded, coloured rectangle below the page label on the nav bar. Using CSS, set the indicator to be visible if the "is-active" class is on. This is done with the following code: 
 
