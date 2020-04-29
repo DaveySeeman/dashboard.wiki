@@ -1,3 +1,4 @@
+**Summary:** 
 Today was a short, 15 minute work period I spent setting up my Repo. I am now very exited to begin working on my project. I did not go into too much detail on this daily blog because the work period was so short.
 
 **Tasks:**
