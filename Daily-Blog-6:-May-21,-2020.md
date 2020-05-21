@@ -23,7 +23,9 @@ Step 1. Follow the instructions on the Game of 5 video to code a chorpleth map g
 
 Step 2. Customize colours in map to go from light orange to dark red using javascript if statements. Also, customize the popups that contain death counts of various provinces to become bold, red `h1` text by adding the following code: `layer.bindPopup('<center><h3 style="color:black; font-family:monospace;">Deaths:</h3><b><h1 style="color:red;">'+feature.properties.deaths+'</h1></b></center>');`
 
-Finished Map:
+Finished Choropleth Map:
+
+![](https://github.com/DaveySeeman/dashboard/blob/master/DailyBlog6.png)
 
 Task 3. Instructions on Index.html - 5 minutes
 
