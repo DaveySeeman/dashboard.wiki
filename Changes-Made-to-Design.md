@@ -10,6 +10,8 @@ Another change I made was to add a box around the "Choose a Data Type" section o
 
 3. Choropleth Map Colours
 
-I changed the colours on the chloropleth map graph. The colours were only slightly changed from the example because they both use warm colours (red, yellow, and orange). However now, the colours contain more orange shades than before, and yellow is no longer used. I made this change because I wanted all the shades in the choropleth graph to be a similar colour, rather than a mixture of all three warm colours. I thought 
+I changed the colours on the chloropleth map graph. The colours were only slightly changed from the example because they both use warm colours (red, yellow, and orange). However now, the colours contain more orange shades than before, and yellow is no longer used. I made this change because I wanted all the shades in the choropleth graph to be a similar colour, rather than a mixture of all three warm colours. I thought that this would make the graph easier to understand.
 
 4. Label Changes
+
+Multiple labels were changed over the course of the project. The most significant label change was changing the "About" page to instead be called, "In Canada", because I decided to place the choropleth map on this page.
