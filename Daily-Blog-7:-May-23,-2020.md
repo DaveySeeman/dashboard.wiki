@@ -28,3 +28,5 @@ Step 3. Use a for loop to loop through the JSON data containing all the countrie
 
 **Search for a Country Feature:**
 
+![](https://github.com/DaveySeeman/dashboard/blob/master/DailyBlog7.png)
+
