@@ -1,3 +1,15 @@
-All Changes made To Design:
+**All Changes Made To Design:**
 
-1. The most obvious change I made to my original site was changing the data from March 22 to April 21. I believed that making this change would improve my coding skills. This is because I practiced both wrangling data and coding in python (convert.py). Not only that, changing the data also made it more recent.
+1. Data Change
+
+The most obvious change I made to my original site was changing the data from March 22 to April 21. I believed that making this change would improve my coding skills. This is because I practiced both wrangling data and coding in python (convert.py). Not only that, changing the data also made it more recent.
+
+2. Section Box
+
+Another change I made was to add a box around the "Choose a Data Type" section on my homepage. A 1 px solid black border now surrounds the dropdown option box, the submit button, and the section label. Adding the box made my dashboard look more organized. Before the box was added, the dropdown option box and submit button looked like they were badly placed because they did not fit well with the other elements on the page.
+
+3. Choropleth Map Colours
+
+I changed the colours on the chloropleth map graph. The colours were only slightly changed from the example because they both use warm colours (red, yellow, and orange). However now, the colours contain more orange shades than before, and yellow is no longer used. I made this change because I wanted all the shades in the choropleth graph to be a similar colour, rather than a mixture of all three warm colours. I thought 
+
+4. Label Changes
