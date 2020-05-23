@@ -35,4 +35,4 @@ Task 4. File Names - 5 minutes
 
 Step 1. Change visuals.html to graph.html. Change about.html to choropleth.html because the choropleth graph is placed on this page. 
 
-Step 2. Due to the file name changes, some changes must be made to the navbar. Replace navbar page label "About"  to instead be, "In Canada". Change the page label, "Visuals" to become, "Graph".
+Step 2. Due to the file name changes, some changes must be made to the navbar. Replace navbar page label "About"  to "In Canada". Change the page label "Visuals" to become "Graph".
